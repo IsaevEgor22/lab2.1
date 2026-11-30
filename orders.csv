@@ -1,0 +1,18 @@
+order_id,client,city,category,product,order_date,delivery_days,qty,price,discount,status,promo_code,manager
+105,"  иван петров "," москва "," Smart Home "," Pro Hub 2 ",2025-03-14,3,2,12500.0,0.1,paid,SALE10,Анна Смирнова
+102,"иван петров","Москва","Smart Home","PRO HUB 2",2025-03-14,5,1,12500.0,0.0,new,NO_PROMO,Анна Смирнова
+108," мария соколова "," санкт-петербург "," Audio "," Studio Mic ",2025-03-15,2,3,8500.0,0.05,shipped,VIP20,Дмитрий Волков
+101, олег романов," казань "," Accessories "," Usb Cable ",2025-01-31,4,5,400.0,0.0,cancelled,NO_PROMO,Елена Орлова
+110," елена мороз "," новосибирск "," Laptops "," Ultrabook X ",2025-04-20,2,1,45000.0,0.1,paid,SPRING15,Дмитрий Волков
+104," алексей грязнов "," екатеринбург "," Tablets "," Pad Mini ",2025-02-28,7,2,9000.0,0.0,returned,NO_PROMO,Анна Смирнова
+
+
+
+
+
+
+
+
+
+
+
